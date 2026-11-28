@@ -364,6 +364,32 @@
       font-size: 0.98rem;
       opacity: 0.82;
     }
+    .menu-subblock {
+      margin-top: 64px;
+    }
+
+    .menu-subblock-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      margin-bottom: 24px;
+    }
+
+    .dish-card--no-photo {
+      padding-top: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .desserts-note-box {
+      margin-top: 64px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .desserts-note-box p {
+      font-size: 1.05rem;
+      opacity: 0.9;
+    }
 
     /* =========================================================
        5. CARTA DEI VINI (Su sfondo rosso vino #5c1a18)
@@ -929,6 +955,43 @@
         </article>
       </div>
     </div>
+    <!-- SECONDI PIATTI (senza foto, divisi dalle linee grigie) -->
+      <div class="menu-subblock">
+        <span class="eyebrow" style="color: var(--accent);">Secondi</span>
+        <h3 class="menu-subblock-title">Dalla cucina e dalla brace</h3>
+
+        <div class="menu-grid">
+          <article class="dish-card dish-card--no-photo">
+            <div class="dish-head">
+              <h3>Arrosto misto della casa</h3>
+              <span class="dish-price">€ 16</span>
+            </div>
+            <p class="dish-note">Carni selezionate cotte al forno con contorni di stagione.</p>
+          </article>
+
+          <article class="dish-card dish-card--no-photo">
+            <div class="dish-head">
+              <h3>Bollito misto reggiano</h3>
+              <span class="dish-price">€ 17</span>
+            </div>
+            <p class="dish-note">Tagli tradizionali serviti caldi con salse del territorio.</p>
+          </article>
+
+          <article class="dish-card dish-card--no-photo">
+            <div class="dish-head">
+              <h3>Tagliata di manzo</h3>
+              <span class="dish-price">€ 18</span>
+            </div>
+            <p class="dish-note">Servita con rosmarino, scaglie di Parmigiano Reggiano e contorno.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- DOLCI -->
+      <div class="desserts-note-box">
+        <span class="eyebrow" style="color: var(--accent);">Dolci</span>
+        <p>Chiedere al personale di sala per le disponibilità del giorno.</p>
+      </div>
   </section>
 
   <!-- 3. CARTA DEI VINI -->
