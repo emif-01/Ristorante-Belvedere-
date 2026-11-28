@@ -757,8 +757,17 @@
       opacity: 0.75;
     }
 
-    .table-hour td {
-      margin-right: 12px;
+    .menu-subblock table {
+    border-collapse: collapse;
+    }
+    
+    .menu-subblock td {
+        padding: 6px 0; 
+    }
+    
+    .menu-subblock td:first-child {
+        padding-right: 28px; 
+        font-weight: bold;   
     }
 
     /* =========================================================
@@ -873,9 +882,9 @@
     </div>
   </section>
 
- <section class="section-pad">
-  <div class="container">
-   <table class="table-hour">
+<div class="container">
+  <div class="menu-subblock">
+   <table>
      <tr>
        <td>Lun</td>
        <td>Chiuso</td>
@@ -906,7 +915,7 @@
      </tr>
    </table> 
   </div>
- </section> 
+ </div> 
 
   <!-- 2. MENU PRINCIPALE -->
   <section id="menu" class="section-pad">
